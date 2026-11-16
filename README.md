@@ -109,7 +109,7 @@ Through mentorship and knowledge sharing, I aspire to contribute to **learning, 
 
 A technology-first tax and financial consulting platform.
 
-*Stage: Pre-Series Funding Stage | Stealth Mode*. - $600k USD we did it, let's go bhaiya - (are we coming out of stealth - NAHHHHHH) !!
+*Stage: Pre-Series Funding Stage | Stealth Mode*. - $600k USD fund raised - we did it!, let's go bhaiya - (are we coming out of stealth - NAHHHHHH) !!
 
 ### 2. Arogyavani – Doctor Talks
 
@@ -256,7 +256,7 @@ An AI-powered multilingual voice platform providing personalized assistance and 
 - Date: December 2026.
 - Status: Accepted; To be Presented.
 
-**6. PhysXAI: Diagnosing Physical Hallucinations in Weather and Climate Foundation Models**
+**6. [[PhysXAI: Diagnosing Physical Hallucinations in Weather and Climate Foundation Models](https://arxiv.org/html/2611.15053v1)]**
 
 - Authors: Nikhil Raj, Anjan Mahapatra*.
 - Conference: XAI4Science, NeurIPS Workshop.
