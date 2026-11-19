@@ -216,6 +216,12 @@ An AI-powered multilingual voice platform providing personalized assistance and 
 - Journal: *Computer Methods in Applied Mechanics and Engineering*, Elseiver.  
 - Status: Under Review.
 
+**5. Machine Learning-Assisted Numerical Modelling of Artificial Coral Reef Hydrodynamics**
+
+- Authors: Nivedia M. Jose, Anjan Mahapatra*. 
+- Journal: *Physics of Fluids*, AIPS Publishing.  
+- Status: Under Submission.
+
 ---
 
 ## 3. Conference Publications
