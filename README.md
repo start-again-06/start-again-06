@@ -201,14 +201,16 @@ An AI-powered multilingual voice platform providing personalized assistance and 
 **2. Droplet Dynamics and Control in Microfluidic Platform for Enhanced System Design**
 
 - Authors: Anjan Mahapatra*, Rithanya Raj.
-- Journal: *Frontiers in Lab on a Chip Technologies – Micro- and Nano-fluidics*, Frontiers.(Special Issue)
+- Journal: *Frontiers in Lab on a Chip Technologies – Micro- and Nano-fluidics*, Frontiers.(Special Issue)   
 - Status: Accepted and Under Publication.
 
 **3.  Pricing Strategy in the Manufacturing Sector: An Integrated Modeling Framework**
 
 - Author: Anjan Mahapatra*.
-- Journal: *American Journal of Operations Management and Information Systems*, Science Publishing Group.
-- Status: Accepted and Under Publication.
+- Journal: *International Journal of Accounting, Finance and Risk Management*, Science Publishing Group.
+- Volume: 11, Issue 4.
+- DOI: [https://www.sciencepublishinggroup.com/article/10.11648/j.ijafrm.20261104.12](https://www.sciencepublishinggroup.com/article/10.11648/j.ijafrm.20261104.12))
+- Publication Date: November 2026.
 
 **4. Hardware-Efficient Physics-Informed Deep Learning for High-Performance FPGA Implementation**
 
