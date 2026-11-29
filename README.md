@@ -204,7 +204,7 @@ An AI-powered multilingual voice platform providing personalized assistance and 
 - Journal: *Frontiers in Lab on a Chip Technologies – Micro- and Nano-fluidics*, Frontiers.(Special Issue)   
 - Status: Accepted and Under Publication.
 
-**3.  Pricing Strategy in the Manufacturing Sector: An Integrated Modeling Framework**
+**3. [Pricing Strategy in the Manufacturing Sector: An Integrated Modeling Framework](https://www.sciencepublishinggroup.com/article/10.11648/j.ijafrm.20261104.12)**
 
 - Author: Anjan Mahapatra*.
 - Journal: *International Journal of Accounting, Finance and Risk Management*, Science Publishing Group.
