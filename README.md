@@ -280,14 +280,6 @@ An AI-powered multilingual voice platform providing personalized assistance and 
 - Date: December 2026.
 - Status: Accepted; To be Presented.
 
-**8. Learning to Levitate: Reinforcement Learning for Adaptive Acoustic Control of Droplet Dynamics**
-
-- Authors: Anjan Mahapatra*, Nikhil Raj.
-- Conference: 15th International Conference on Learning Representations (ICLR 2027).
-- Location: California, United States.
-- Date: April 2027.
-- Status: Under Review (Hybrid).
-
 ---
 
 ## 4. Book Chapter Publications
