@@ -183,7 +183,7 @@ An AI-powered multilingual voice platform providing personalized assistance and 
 
 **Soch to Scale: Thinking, Decisions & Strategy in Product Management**
 
-- Author: Anjan Mahapatra*
+- Author: *Anjan Mahapatra*
 - Press: Searching for the right press to publish :).
 
 ---
@@ -192,7 +192,7 @@ An AI-powered multilingual voice platform providing personalized assistance and 
 
 **1. [Suspension Dynamics of Droplets in Acoustic and Gravitational Fields](https://doi.org/10.1103/PhysRevFluids.10.063602)**
 
-- Authors: Jeyapradhap Thirisangu, Anjan Mahapatra*, Karthick Subramani.
+- Authors: Jeyapradhap Thirisangu, *Anjan Mahapatra*, Karthick Subramani.
 - Journal: *Physical Review Fluids, American Physical Society*.
 - Volume: 10, Article 063602.
 - DOI: [10.1103/PhysRevFluids.10.063602](https://doi.org/10.1103/PhysRevFluids.10.063602).
@@ -200,13 +200,13 @@ An AI-powered multilingual voice platform providing personalized assistance and 
 
 **2. Droplet Dynamics and Control in Microfluidic Platform for Enhanced System Design**
 
-- Authors: Anjan Mahapatra*, Rithanya Raj.
+- Authors: *Anjan Mahapatra*, Rithanya Raj.
 - Journal: *Frontiers in Lab on a Chip Technologies – Micro- and Nano-fluidics*, Frontiers.(Special Issue)   
 - Status: Accepted and Under Publication.
 
 **3. [Pricing Strategy in the Manufacturing Sector: An Integrated Modeling Framework](https://www.sciencepublishinggroup.com/article/10.11648/j.ijafrm.20261104.12)**
 
-- Author: Anjan Mahapatra*.
+- Author: *Anjan Mahapatra*.
 - Journal: *International Journal of Accounting, Finance and Risk Management*, Science Publishing Group.
 - Volume: 11, Issue 4.
 - DOI: [https://www.sciencepublishinggroup.com/article/10.11648/j.ijafrm.20261104.12](https://www.sciencepublishinggroup.com/article/10.11648/j.ijafrm.20261104.12))
@@ -214,19 +214,19 @@ An AI-powered multilingual voice platform providing personalized assistance and 
 
 **4. Hardware-Efficient Physics-Informed Deep Learning for High-Performance FPGA Implementation**
 
-- Authors: Rithanya Raj, Anjan Mahapatra*, Manuraj Vanamala.  
+- Authors: Rithanya Raj, *Anjan Mahapatra*, Manuraj Vanamala.  
 - Journal: *Computer Methods in Applied Mechanics and Engineering*, Elseiver.  
 - Status: Under Review.
 
 **5. Machine Learning-Assisted Numerical Modelling of Artificial Coral Reef Hydrodynamics**
 
-- Authors: Nivedia M. Jose, Anjan Mahapatra*. 
+- Authors: Nivedia M. Jose, *Anjan Mahapatra*. 
 - Journal: *Physics of Fluids*, AIPS Publishing.  
 - Status: Under Submission.
 
 **6. Transaction-Cost-Aware Portfolio Rebalancing: Classical Benchmarks, QUBO Encodings, and a Quantum Comparison**
 
-- Authors: Anjan Mahapatra*, Shreya Momaya, Yash Vardhan Goel. 
+- Authors: *Anjan Mahapatra*, Shreya Momaya, Yash Vardhan Goel. 
 - Journal: *Applied Stochastic Models in Business and Industry*, Wiley Publisher.  
 - Status: Under Submission.
 
@@ -236,35 +236,35 @@ An AI-powered multilingual voice platform providing personalized assistance and 
 
 **1. [Optimal Transport PINNs: A Data-Efficient Approach to High-Fidelity Turbulence Modeling](https://www.researchgate.net/publication/392514084_Optimal_Transport_PINNs_A_Data-Efficient_Approach_to_High-Fidelity_Turbulence_Modeling)**
 
-- Authors: Anjan Mahapatra*, Nikhil Raj.
+- Authors: *Anjan Mahapatra*, Nikhil Raj.
 - Conference: 5th Mathematical and Scientific Machine Learning (MSML 2025).
 - Institution: University of Naples, Italy.
 - Date: August 2025.
 
 **2. [Particle-Fluid Interactions in Acoustically Driven Convection System: A Study on Microbead Dynamics](https://www.researchgate.net/publication/392513986_Particle-Fluid_Interactions_in_Acoustically_Driven_Convection_System_A_Study_on_Microbead_Dynamics)**
 
-- Authors: Anjan Mahapatra*, S. Muthu Shravan.
+- Authors: *Anjan Mahapatra*, S. Muthu Shravan.
 - Conference: 2nd UK Microfluidic Conference.
 - Institution: University of Leeds, UK.
 - Date: June 2025.
 
 **3. [Numerical Investigation of droplets in a vertical minichannel subjected to standing acoustic waves](https://www.researchgate.net/publication/385851746_Numerical_Investigation_of_droplets_in_a_vertical_minichannel_subjected_to_standing_acoustic_waves)**
 
-- Authors: Jeyapradhap Thirisangu, Anjan Mahapatra*, Karthick Subramani.
+- Authors: Jeyapradhap Thirisangu, *Anjan Mahapatra*, Karthick Subramani.
 - Conference: 10th International and 50th National Conference on Fluid Mechanics and Fluid Power (FMFP 2023).
 - Institution: IIT Jodhpur.
 - Date: December 2023.
 
 **4. [Experimental investigation on the influence of acoustic radiation force direction on droplet sorting using BAW](https://www.researchgate.net/publication/385851927_Experimental_investigation_on_the_influence_of_acoustic_radiation_force_direction_on_droplet_sorting_using_BAW)**
 
-- Authors: Jeyapradhap Thirisangu, Anjan Mahapatra*, Karthick Subramani.
+- Authors: Jeyapradhap Thirisangu, *Anjan Mahapatra*, Karthick Subramani.
 - Conference: International Conference on Fluid Mechanics and Nanoelectronics (ICRAFMN 2023).
 - Institution: Manipal Institute of Technology, Bangalore & National Institute of Technology, Uttarakhand.
 - Date: July 2023.
 
 **5. Physics-Informed Boltzmann Kinetic Learning for Subgrid-Scale Turbulence Modeling in the Lattice Boltzmann Framework**
 
-- Authors: Anjan Mahapatra*, Nikhil Raj.
+- Authors: *Anjan Mahapatra*, Nikhil Raj.
 - Conference: 13th International and 53rd National Conference on Fluid Mechanics and Fluid Power (FMFP 2026).
 - Institution: NIT Rourkela.
 - Date: December 2026.
@@ -272,7 +272,7 @@ An AI-powered multilingual voice platform providing personalized assistance and 
 
 **6. [PhysXAI: Diagnosing Physical Hallucinations in Weather and Climate Foundation Models](https://arxiv.org/html/2611.15053v1)**
 
-- Authors: Nikhil Raj, Anjan Mahapatra*.
+- Authors: Nikhil Raj, *Anjan Mahapatra*.
 - Conference: XAI4Science, NeurIPS Workshop.
 - Location: Sydney, Australia.
 - Date: December 2026.
@@ -280,7 +280,7 @@ An AI-powered multilingual voice platform providing personalized assistance and 
 
 **7. An Autonomous Multimodal Agentic AI Framework for Personalized Physiological Monitoring and Early Health-Risk Assessment Using Wearable Sensors**
 
-- Authors: Rithanya Raj, Anjan Mahapatra*.
+- Authors: Rithanya Raj, *Anjan Mahapatra*.
 - Conference: 23rd IEEE India Council International Conference (INDICON 2026).
 - Institution: Sri Sai Ram College of Engineering, Tamil Nadu.
 - Date: December 2026.
@@ -292,7 +292,7 @@ An AI-powered multilingual voice platform providing personalized assistance and 
 
 **1. [Sustainable Green Lubricants](https://doi.org/10.1201/9781003535447-2)**
 
-- Authors: Anjan Mahapatra*, Prameet Vats, Arun Kumar Bambam, Avinash Kumar, Kishor Kumar Gajrani.
+- Authors: *Anjan Mahapatra*, Prameet Vats, Arun Kumar Bambam, Avinash Kumar, Kishor Kumar Gajrani.
 - Book: *Performance Characterization of Lubricants*.
 - Publisher: CRC Press.
 - DOI: [10.1201/9781003535447-2](https://doi.org/10.1201/9781003535447-2).
@@ -300,7 +300,7 @@ An AI-powered multilingual voice platform providing personalized assistance and 
 
 **2. [Scientific Machine Learning and Physics-Based Modeling in Manufacturing](https://doi.org/10.1115/1.889312_ch2)**
 
-- Authors: Anjan Mahapatra*, Prameet Vats, Arun Kumar Bambam, Kuldeep Saxena, Kishor Kumar Gajrani.
+- Authors: *Anjan Mahapatra*, Prameet Vats, Arun Kumar Bambam, Kuldeep Saxena, Kishor Kumar Gajrani.
 - Book: *Data-Driven Decision Making in Advanced Manufacturing*.
 - Publisher: ASME.
 - DOI: [10.1115/1.889312_ch2](https://doi.org/10.1115/1.889312_ch2).
@@ -308,7 +308,7 @@ An AI-powered multilingual voice platform providing personalized assistance and 
 
 **3. [Nanofluids in Lubrication and Tribology](https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B9780443445026000207?via%3Dihub)**
 
-- Authors: Arun Kumar Bambam, Prameet Vats, Anjan Mahapatra*.
+- Authors: Arun Kumar Bambam, Prameet Vats, *Anjan Mahapatra*.
 - Book: *Fundamentals and Applications of Nanofluids*.
 - Publisher: Elsevier.
 - DOI: [10.1016/B978-0-443-44502-6.00020-7](https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B9780443445026000207?via%3Dihub).
@@ -316,7 +316,7 @@ An AI-powered multilingual voice platform providing personalized assistance and 
 
 **4. Ethics, Policy, and Governance in Sustainable Manufacturing**
 
-- Authors: Anjan Mahapatra*, Prameet Vats, Arun Kumar Bambam, Kuldeep Saxena, Rajnish Mallick, Kishor Kumar Gajrani.
+- Authors: *Anjan Mahapatra*, Prameet Vats, Arun Kumar Bambam, Kuldeep Saxena, Rajnish Mallick, Kishor Kumar Gajrani.
 - Book: *Human-Centric Smart Manufacturing: Industry 5.0 and Beyond*.
 - Publisher: ASME.
 - Status: Accepted and Under Publication.
