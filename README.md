@@ -268,7 +268,6 @@ An AI-powered multilingual voice platform providing personalized assistance and 
 - Conference: 13th International and 53rd National Conference on Fluid Mechanics and Fluid Power (FMFP 2026).
 - Institution: NIT Rourkela.
 - Date: December 2026.
-- Status: Accepted; To be Presented.
 
 **6. [PhysXAI: Diagnosing Physical Hallucinations in Weather and Climate Foundation Models](https://arxiv.org/html/2611.15053v1)**
 
@@ -276,7 +275,6 @@ An AI-powered multilingual voice platform providing personalized assistance and 
 - Conference: XAI4Science, NeurIPS Workshop.
 - Location: Sydney, Australia.
 - Date: December 2026.
-- Status: Accepted; To be Presented.
 
 **7. An Autonomous Multimodal Agentic AI Framework for Personalized Physiological Monitoring and Early Health-Risk Assessment Using Wearable Sensors**
 
