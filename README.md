@@ -224,6 +224,12 @@ An AI-powered multilingual voice platform providing personalized assistance and 
 - Journal: *Physics of Fluids*, AIPS Publishing.  
 - Status: Under Submission.
 
+**6. Transaction-Cost-Aware Portfolio Rebalancing: Classical Benchmarks, QUBO Encodings, and a Quantum Comparison**
+
+- Authors: Anjan Mahapatra*, Shreya Momaya, Yash Vardhan Goel. 
+- Journal: *Applied Stochastic Models in Business and Industry*, Wiley Publisher.  
+- Status: Under Submission.
+
 ---
 
 ## 3. Conference Publications
