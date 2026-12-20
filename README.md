@@ -282,7 +282,6 @@ An AI-powered multilingual voice platform providing personalized assistance and 
 - Conference: 23rd IEEE India Council International Conference (INDICON 2026).
 - Institution: Sri Sai Ram College of Engineering, Tamil Nadu.
 - Date: December 2026.
-- Status: Accepted; To be Presented.
 
 ---
 
