@@ -36,6 +36,7 @@ His multidisciplinary expertise is reinforced by professional credentials and de
 | CFA Institute | CFA® Level I |
 | Corporate Finance Institute (CFI) | CIPM® Level I |
 | U.S. Green Building Council (USGBC) | LEED® Green Associate |
+| Corporate Finance Institute (CFI) | AIFM™ | 
 
 These qualifications reflect his diverse understanding of product management, project execution, investment analysis, portfolio performance measurement, and sustainable building practices.
 
